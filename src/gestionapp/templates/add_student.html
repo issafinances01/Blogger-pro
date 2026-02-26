@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ADD_STD</title>
+</head>
+<body>
+    <form method="POST">
+        {% csrf_token %}
+        <label>Nom</label>
+        {{form.first_name}}
+        <label>Prenom</label>
+        {{form.last_name}}
+        <label>Age</label>
+        {{form.age}}
+
+    <button type="submit" class="btn btn-success">Enregistrez</button>
+    </form>
+</body>
+</html>

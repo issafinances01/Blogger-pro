@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ADD_BLOGS</title>
+</head>
+<body>
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <label>User</label>
+        {{form.student_use}}
+        <label>Titre</label>
+        {{form.title}}
+        <label>Content</label>
+        {{form.content}}
+        <label>Date</label>
+        {{form.date}}
+        <label>Image</label>
+        {{form.thumbnail}}
+
+        <input type="submit" value="Save">
+
+    </form>
+</body>
+</html>
